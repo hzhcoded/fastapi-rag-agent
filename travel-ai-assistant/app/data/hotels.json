@@ -1,0 +1,35 @@
+{
+  "hotels": [
+    {
+      "hotel_id": 1,
+      "name": "北京中心酒店",
+      "city": "北京",
+      "price": 520,
+      "rating": 4.7
+    },
+    {
+      "hotel_id": 2,
+      "name": "北京机场酒店",
+      "city": "北京",
+      "price": 430,
+      "rating": 4.5
+    },
+    {
+      "hotel_id": 3,
+      "name": "上海外滩酒店",
+      "city": "上海",
+      "price": 680,
+      "rating": 4.8
+    }
+  ],
+  "orders": [
+    {
+      "order_id": 1,
+      "user_id": 1,
+      "hotel_name": "北京中心酒店",
+      "city": "北京",
+      "check_in": "2026-05-25",
+      "check_out": "2026-05-27"
+    }
+  ]
+}

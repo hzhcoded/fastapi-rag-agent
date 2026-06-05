@@ -1,0 +1,32 @@
+[
+  {
+    "flight_id": 1,
+    "flight_number": "CA1234",
+    "from_city": "\u4e0a\u6d77",
+    "to_city": "\u5317\u4eac",
+    "date": "2026-05-22",
+    "departure_time": "08:30",
+    "arrival_time": "10:45",
+    "price": 860
+  },
+  {
+    "flight_id": 2,
+    "flight_number": "MU5678",
+    "from_city": "\u4e0a\u6d77",
+    "to_city": "\u5317\u4eac",
+    "date": "2026-05-22",
+    "departure_time": "13:20",
+    "arrival_time": "15:35",
+    "price": 920
+  },
+  {
+    "flight_id": 3,
+    "flight_number": "CZ9012",
+    "from_city": "\u5e7f\u5dde",
+    "to_city": "\u6210\u90fd",
+    "date": "2026-05-23",
+    "departure_time": "09:10",
+    "arrival_time": "11:40",
+    "price": 780
+  }
+]
